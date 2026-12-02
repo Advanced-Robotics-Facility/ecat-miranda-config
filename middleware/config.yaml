@@ -10,4 +10,4 @@ dds:
     depth: 10
 
   service:
-    transport: zmq 
+    transport: shm 
