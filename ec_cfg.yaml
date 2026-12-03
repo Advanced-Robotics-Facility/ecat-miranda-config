@@ -17,8 +17,4 @@ robot:
   
 middleware:
   folder: '${PWD}/middleware/'
-  
-ros2:
-  namespace: /advrf/miranda
-  folder:  '${PWD}/ros2/'
 
