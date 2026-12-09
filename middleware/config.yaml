@@ -1,10 +1,28 @@
 version: 1
 
-dds:
-  robot_name: miranda
+robot:
+  name: miranda
   namespace: advrf
+
+runtime:
+  publishers_hz: 1000
+  subscribers_hz: 250
+  service_hz: 50
+
+discovery:
+  mode: scan
+  scan_duration_ms: 200
+
+zenoh:
+  wire_format: ros2cdr # protobuf
+  service:
+    transport: shm 
+
+dds:
   domain: 42
   declare_to_ros: true
+  service:
+    transport: shm
   qos:
     state:
       reliability: best_effort
@@ -16,15 +34,3 @@ dds:
       durability: volatile
       history: keep_last
       depth: 10
-
-  service:
-    transport: shm
-
-runtime:
-  publishers_hz: 1000
-  subscribers_hz: 0 
-  service_hz: 0 
-
-discovery:
-  mode: scan
-  scan_duration_ms: 200
