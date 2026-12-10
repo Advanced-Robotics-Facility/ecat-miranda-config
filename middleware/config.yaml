@@ -14,7 +14,8 @@ discovery:
   scan_duration_ms: 200
 
 zenoh:
-  wire_format: ros2cdr # protobuf
+  wire_format: rmw_zenoh # ros2cdr / protobuf
+  session_config: zenoh/zenoh_client.json5
   service:
     transport: shm 
 
