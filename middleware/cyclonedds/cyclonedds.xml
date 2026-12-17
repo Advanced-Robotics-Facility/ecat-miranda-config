@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- export CYCLONEDDS_URI="path/to/cyclonedds.xml" -->
+<CycloneDDS xmlns="https://cdds.io/config">
+    <Domain id="any">
+        <General>
+            <Interfaces>
+                <!-- setup for advantech, waring to adapt to your config -->
+                <NetworkInterface name="eno1"/>
+            </Interfaces>
+            <AllowMulticast>spdp</AllowMulticast>
+            <DontRoute>true</DontRoute>
+        </General>
+
+        <Discovery>
+            <SPDPInterval>1s</SPDPInterval>
+        </Discovery>
+    </Domain>
+</CycloneDDS>

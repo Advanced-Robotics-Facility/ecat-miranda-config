@@ -6,8 +6,8 @@ robot:
 
 runtime:
   publishers_hz: 1000
-  subscribers_hz: 250
-  service_hz: 50
+  subscribers_hz: 0 # 0 = non-periodic
+  service_hz: 0 # 0 = non-periodic
 
 discovery:
   mode: scan
